@@ -1,0 +1,9 @@
+{
+  "slug": "fedavg-jl-shared-sketch-upload",
+  "title": "Johnson-Lindenstrauss shared-sketch uploads with a server-side debiasing inverse, decoupling upload cost from drift",
+  "parent_arxiv": "1602.05629",
+  "lens": "Compression & information theory",
+  "kind": "experimental",
+  "started": "2026-06-26",
+  "github_url": "https://github.com/pleyva2004/fedavg-jl-shared-sketch-upload"
+}
